@@ -8,10 +8,7 @@
 2. **Web Application** (React) - เว็บแอปพลิเคชันสำหรับแสดงข้อมูลแบบ Real-time
 3. **Backend & Admin Dashboard** (Node.js + React) - ระบบจัดการข้อมูลและแดชบอร์ดสำหรับผู้ดูแลระบบ
 
-## 🚀 การติดตั้งและรันระบบ
-
-### ความต้องการพื้นฐาน (Prerequisites)
-
+## การติดตั้งและรันระบบ
 **ก่อนเริ่มติดตั้งโปรเจค ต้องมี:**
 - **Node.js** (เวอร์ชัน 16 ขึ้นไป) - สำหรับ Web และ Backend
 - **npm** หรือ **yarn** - Package manager สำหรับ Node.js
@@ -21,7 +18,6 @@
 ---
 
 ### 1. Mobile Application (Flutter)
-
 #### การติดตั้ง Dependencies
 ```bash
 cd flood_warning_651463053
@@ -46,7 +42,6 @@ flutter run -d chrome
 ---
 
 ### 2. Web Application (React)
-
 #### การติดตั้ง Dependencies
 ```bash
 cd flood_warning_651463053_web
@@ -57,7 +52,7 @@ npm install
 ```bash
 npm run dev
 ```
-**เข้าใช้งานที่:** http://localhost:5174
+**เข้าใช้งานที่:** http://localhost:xxxx
 
 **CSS Libraries และ Dependencies หลักที่ติดตั้ง:**
 - **Framework:** `react: ^19.2.0` และ `react-dom: ^19.2.0`
@@ -80,7 +75,7 @@ cd flood_warning_651463053_backend/server
 npm install
 npm run dev
 ```
-**รันที่:** http://localhost:5000
+**รันที่:** http://localhost:xxxx
 
 **Dependencies หลัก:**
 - `express` - Web framework
@@ -94,7 +89,7 @@ cd flood_warning_651463053_backend/admin
 npm install
 npm run dev
 ```
-**เข้าใช้งานที่:** http://localhost:5173
+**เข้าใช้งานที่:** http://localhost:xxxx
 
 **CSS Libraries และ Dependencies หลักที่ติดตั้ง:**
 - **Framework:** `react: ^18.x` - React framework
@@ -109,7 +104,6 @@ npm run dev
 ---
 
 ## การตั้งค่า CSS Framework
-
 ### Tailwind CSS Configuration
 ทั้ง Web App และ Admin Dashboard ใช้ Tailwind CSS ซึ่งตั้งค่าไว้ใน:
 - `tailwind.config.js` - การตั้งค่าหลักของ Tailwind
@@ -124,7 +118,6 @@ npm run build  # ควรไม่มี error เกี่ยวกับ CSS
 ```
 
 ## API Endpoints หลัก
-
 ### Authentication
 - `POST /api/auth/login` - เข้าสู่ระบบ
 - `POST /api/auth/logout` - ออกจากระบบ
@@ -209,8 +202,8 @@ npm run build  # ควรไม่มี error เกี่ยวกับ CSS
 ## การใช้งาน
 1. **เริ่มต้น:** รัน Backend server ก่อนเสมอ
 2. **Mobile:** ติดตั้งแอปผ่าน Flutter หรือใช้งานผ่านเว็บ
-3. **Web:** เข้าใช้งานผ่าน browser ที่ http://localhost:5174
-4. **Admin:** เข้าจัดการระบบที่ http://localhost:5173
+3. **Web:** เข้าใช้งานผ่าน browser ที่ http://localhost:xxxx
+4. **Admin:** เข้าจัดการระบบที่ http://localhost:xxxx
 
 ## การทำงานของระบบ
 1. **อุปกรณ์วัดระดับน้ำ** ส่งข้อมูลไปยัง Backend
@@ -225,15 +218,8 @@ npm run build  # ควรไม่มี error เกี่ยวกับ CSS
 - ระบบพยากรณ์ AI ต้องการการฝึกอบรมด้วยข้อมูลจริง
 
 ## ผู้พัฒนา
-- นายอนิพัทย์ใจวรณ์ ใจวรณ์
+- นายอนิพัทย์ใจวรณ์ ใจวรณ์ 651463053
 - นักศึกษาสาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏเชียงราย
 - โปรเจคนี้เป็นส่วนหนึ่งของการเรียนการสอน
 
-## 📄 ใบอนุญาต
-
-MIT © CRRU
-
----
-
-**พัฒนาด้วย ❤️ สำหรับการป้องกันและเตือนภัยน้ำท่วม**
 
