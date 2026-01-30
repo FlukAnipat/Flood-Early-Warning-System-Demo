@@ -8,45 +8,69 @@
 2. **Web Application** (React) - เว็บแอปพลิเคชันสำหรับแสดงข้อมูลแบบ Real-time
 3. **Backend & Admin Dashboard** (Node.js + React) - ระบบจัดการข้อมูลและแดชบอร์ดสำหรับผู้ดูแลระบบ
 
-## การติดตั้งและรันระบบ
+## 🚀 การติดตั้งและรันระบบ
+
+### ความต้องการพื้นฐาน (Prerequisites)
+
+**ก่อนเริ่มติดตั้งโปรเจค ต้องมี:**
+- **Node.js** (เวอร์ชัน 16 ขึ้นไป) - สำหรับ Web และ Backend
+- **npm** หรือ **yarn** - Package manager สำหรับ Node.js
+- **Flutter SDK** (เวอร์ชัน ^3.10.4) - สำหรับ Mobile app
+- **Git** - สำหรับ clone repository
+
+---
 
 ### 1. Mobile Application (Flutter)
 
+#### การติดตั้ง Dependencies
 ```bash
 cd flood_warning_651463053
 flutter pub get
-flutter run
 ```
 
-**ความต้องการของระบบ:**
-- Flutter SDK ^3.10.4
-- Dart SDK
-- Android Studio
+#### การรันแอปพลิเคชัน
+```bash
+# รันบนอุปกรณ์/emulator
+flutter run
 
-**Dependencies หลัก:**
-- `flutter_map: ^5.0.0` - แผนที่แบบ interactive
-- `latlong2: ^0.9.0` - การจัดการพิกัด
-- `shared_preferences: ^2.2.2` - การจัดเก็บข้อมูลแบบ local
+# รันบนเว็บ (ถ้าต้องการ)
+flutter run -d chrome
+```
+
+**Dependencies ที่ติดตั้งอัตโนมัติ:**
+- `flutter_map: ^5.0.0` - ไลบรารีแผนที่แบบ interactive
+- `latlong2: ^0.9.0` - การจัดการพิกัดและตำแหน่งทางภูมิศาสตร์
+- `shared_preferences: ^2.2.2` - การจัดเก็บข้อมูลแบบ local storage
+- `cupertino_icons: ^1.0.8` - Icons สำหรับ iOS style
+
+---
 
 ### 2. Web Application (React)
 
+#### การติดตั้ง Dependencies
 ```bash
 cd flood_warning_651463053_web
 npm install
-npm run dev
 ```
 
-**รันที่:** http://localhost:xxxx
+#### การรันแอปพลิเคชัน
+```bash
+npm run dev
+```
+**เข้าใช้งานที่:** http://localhost:5174
 
-**ความต้องการของระบบ:**
-- Node.js
-- npm
+**CSS Libraries และ Dependencies หลักที่ติดตั้ง:**
+- **Framework:** `react: ^19.2.0` และ `react-dom: ^19.2.0`
+- **CSS Framework:** `tailwindcss: ^4.1.18` - Modern CSS framework
+- **CSS Tools:** 
+  - `@tailwindcss/postcss: ^4.1.18` - PostCSS plugin
+  - `@tailwindcss/vite: ^4.1.18` - Vite integration
+  - `postcss.config.mjs` - PostCSS configuration
+- **Maps:** `react-leaflet: ^5.0.0` และ `leaflet: ^1.9.4` - Interactive maps
+- **Routing:** `react-router-dom: ^7.13.0` - Client-side routing
+- **Build Tool:** `vite: ^7.2.4` - Modern build tool
 
-**Dependencies หลัก:**
-- `react: ^19.2.0` - Frontend framework
-- `react-leaflet: ^5.0.0` - แผนที่ interactive
-- `tailwindcss: ^4.1.18` - CSS framework
-- `vite: ^7.2.4` - Build tool
+---
 
 ### 3. Backend & Admin Dashboard
 
@@ -56,7 +80,13 @@ cd flood_warning_651463053_backend/server
 npm install
 npm run dev
 ```
-**รันที่:** http://localhost:xxxx
+**รันที่:** http://localhost:5000
+
+**Dependencies หลัก:**
+- `express` - Web framework
+- `cors` - Cross-origin resource sharing
+- `jsonwebtoken` - JWT authentication
+- `helmet` - Security middleware
 
 #### Admin Dashboard
 ```bash
@@ -64,7 +94,34 @@ cd flood_warning_651463053_backend/admin
 npm install
 npm run dev
 ```
-**รันที่:** http://localhost:xxxx
+**เข้าใช้งานที่:** http://localhost:5173
+
+**CSS Libraries และ Dependencies หลักที่ติดตั้ง:**
+- **Framework:** `react: ^18.x` - React framework
+- **CSS Framework:** `tailwindcss` - เดียวกับ Web app
+- **UI Components:**
+  - `framer-motion` - Animation library
+  - `recharts` - Chart and graph library
+  - `lucide-react` - Icon library
+- **Routing:** `react-router-dom: ^6.x` - Navigation
+- **Build Tool:** `vite` - Fast development server
+
+---
+
+## การตั้งค่า CSS Framework
+
+### Tailwind CSS Configuration
+ทั้ง Web App และ Admin Dashboard ใช้ Tailwind CSS ซึ่งตั้งค่าไว้ใน:
+- `tailwind.config.js` - การตั้งค่าหลักของ Tailwind
+- `postcss.config.mjs` - การตั้งค่า PostCSS
+- `src/index.css` - การ import Tailwind directives
+
+### การตรวจสอบการติดตั้ง
+```bash
+# ตรวจสอบว่า Tailwind ทำงาน
+cd flood_warning_651463053_web
+npm run build  # ควรไม่มี error เกี่ยวกับ CSS
+```
 
 ## API Endpoints หลัก
 
@@ -171,4 +228,12 @@ npm run dev
 - นายอนิพัทย์ใจวรณ์ ใจวรณ์
 - นักศึกษาสาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏเชียงราย
 - โปรเจคนี้เป็นส่วนหนึ่งของการเรียนการสอน
+
+## 📄 ใบอนุญาต
+
+MIT © CRRU
+
+---
+
+**พัฒนาด้วย ❤️ สำหรับการป้องกันและเตือนภัยน้ำท่วม**
 
